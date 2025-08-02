@@ -1,0 +1,124 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    
+}
+
+
+.header-banner {
+    background-color: #94A6B3;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 15px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-text {
+    text-align: center;
+    color: black;
+    font-size: 250%;
+}
+
+table {
+    width: 95%;
+    border-collapse: collapse;
+    border: 2px solid #000;
+    background-color: #A6A6A6;
+    margin: 2.5% 2.5%;
+}
+
+th, td {
+    padding: 8px;
+    text-align: center;
+    border: 2px solid #000;
+}
+
+th:nth-child(7), td:nth-child(7) {
+    width: 50px;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+tr{
+    background-color: #f2f2f2;
+}
+
+td button {
+    display: block;
+    margin: 0 auto;
+    text-align: center;
+}
+
+table tr:first-child {
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+tr:hover {
+    background-color: #ddd;
+}
+
+i {
+    font-size: 20px;
+}
+
+.adopt-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.footer {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    margin-top: auto;
+}
+
+.header-banner {
+    background-color: #94A6B3;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 15px; /* Rounded corners */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sign-out-button {
+    text-align: right;   
+}
+
+.sign-out-button button {
+    background-color: #D9D9D9;
+    color: black;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+/* Style for the plus icon */
+.sign-out-button button i {
+    margin-right: 5px;
+}

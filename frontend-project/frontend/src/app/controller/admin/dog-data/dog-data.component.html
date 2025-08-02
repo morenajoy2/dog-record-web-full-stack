@@ -1,0 +1,56 @@
+ <head>
+    <title>Dog Records</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <div class="header-banner">
+        <h1 class="header-text">Manage Dog Records</h1>
+        <div class="add-dog-button">
+            <a href="/admin/dogs/add-dog">
+                <button><i class="fas fa-plus"></i> Add Dog</button>
+            </a>
+            <a href="/user/welcome">
+                <button><i class="fa-solid fa-right-to-bracket"></i> Sign Out</button>
+            </a>
+        </div>
+    </div>
+        <table>
+            <tr>
+                <th>Id</th>
+                <th>Image</th>
+                <th>Breed</th>
+                <th>Age</th>
+                <th>Gender</th>
+                <th>Story</th>
+                <th>Status</th>
+                <th>Edit</th>
+                <th>Delete</th>
+            </tr>
+            <tr *ngFor="let dog of dogData" >
+                <td>{{dog.id}}</td>
+                <td>
+                    <img src="{{dog.image}}" alt="{{dog.image}}" width="100">
+                </td>
+                <td>{{dog.breed}}</td>
+                <td>{{dog.age}}</td>
+                <td>{{dog.gender}}</td>
+                <td>{{dog.story}}</td>
+                <td>{{dog.status}}</td>
+                <td>
+                    <button class="edit-button" (click)="editDog(dog.id)"><i class="fas fa-edit"></i></button>
+                </td>
+                <td>
+                    <button class="delete-button" (click)="deleteDog(dog.id)"><i class="fas fa-trash-alt"></i></button>
+                </td>
+            </tr>
+        </table>
+
+    <!--Footer-->
+
+    <div class="footer">
+        <p>The Developers: Nicole Joy Hernandez, John Markus, Evan Naad, Franz Severino, Jian Angelo Zapp</p>
+        <p>&copy; 2023 Mapúa University. All rights reserved.</p>
+    </div>
+
+</body>

@@ -1,0 +1,85 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+.header-banner {
+    background-color: #94A6B3;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 15px; 
+    display: flex;
+    justify-content: space-between;
+}
+
+.header-text {
+    text-align: center;
+    color: black;
+    font-size: 180%;
+}
+
+
+.part {
+    flex: 1;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    padding: 10px; /* Add space from all sides */
+    margin: 10px; /* Add space from all sides */
+}
+
+#left {
+    margin-right: 10px; /* Add a little space between the two parts */
+}
+
+#contact-form {
+    display: flex;
+    flex-direction: column;    
+}
+
+#contact-form label {
+    margin: 10px 0;
+}
+
+#contact-form input,
+#contact-form textarea {
+    padding: 10px;
+    margin: 5px 0;
+}
+
+.add-dog-button {
+    text-align: right;
+    padding: 10px 15px;
+   
+}
+
+.add-dog-button button {
+    background-color: #D9D9D9;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    margin: 5px;
+    text-decoration: none;
+}
+
+.add-dog-button a {
+    text-decoration: none;
+    color: black;
+}
+
+.footer {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    margin-top: auto;
+}
+
+.success-message {
+    color: green;
+    font-weight: bold;
+  }
+  

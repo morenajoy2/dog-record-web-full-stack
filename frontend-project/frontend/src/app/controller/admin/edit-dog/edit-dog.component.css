@@ -1,0 +1,113 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.header-banner {
+    background-color: #94A6B3;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 15px; /* Rounded corners */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-text {
+    text-align: left;
+    color: black;
+    font-size: 250%;
+}
+
+.add-dog-button {
+    text-align: right;
+    
+}
+
+.add-dog-button button {
+    background-color: #D9D9D9;
+    color: black;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+/* Style for the plus icon */
+.add-dog-button button i {
+    margin-right: 5px;
+}
+
+
+.form-table {
+    margin: 20px 10px 0 10px; /* 1 inch from the top, no space from the sides, no space from the bottom */
+    max-width: none; /* Allow it to be as wide as the screen */
+    flex-grow: 1; /* Expand to fill available space */
+}
+
+table {
+    width: 100%; /* Set the table width to 100% to match the header */
+    border: 2px solid black; /* Add a 2px border to the table */
+    border-collapse: collapse; /* Collapse cell borders */
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border: 2px solid black; /* Add a 2px border to each cell */
+}
+
+label {
+    font-weight: bold; /* Make labels bold */
+}
+
+input[type="file"],
+input[type="text"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 2px solid black; /* Add a 2px border to the text box */
+    border-radius: 4px;
+    font-size: 16px;
+    box-sizing: border-box; /* Prevent text boxes from overlapping */
+}
+
+select {
+    background-color: #f5f5f5; /* Light gray background for select inputs */
+}
+
+.dog-story {
+    margin: 0; /* No space from the top */
+}
+
+
+
+.footer {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+@media print {
+    .form-table {
+        max-width: none;
+    }
+
+    table {
+        border: 2px solid black;
+        border-collapse: collapse;
+    }
+
+    th, td {
+        border: 2px solid black;
+    }
+}
